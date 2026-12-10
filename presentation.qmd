@@ -1,5 +1,5 @@
 ---
-title: "Project title"
+title: "A ceiling for a Corolla trade-in"
 format:
   revealjs:
     embed-resources: true
@@ -11,16 +11,16 @@ format:
 
 ## Action
 
-What should be done. Replace this sentence.
+Cap the trade-in offer at the 25th percentile of the advertised price. For a listing at the training median, 52 months, 58,029 km, 110 hp, and 1,072.5 kg, that ceiling is 10,616.58 euros. Do not bid above it. Reconditioning, which is not in the file, would make the bid lower.
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+On the 200 held-out listings the ceiling loses 1,696.68 euros per car. A constant ceiling at the training 25th percentile, 9,450 euros, loses 3,808.45 euros per car. The model saves 2,111.77 euros per car under the 3:1 loss. Offering the predictive mean instead loses 1,867.15 euros per car.
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+On those 200 cars the ceiling is above the advertised price 19 percent of the time. The loss was built for 25 percent. When the ceiling is high, it is high by 732.49 euros on average.
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+The 2,111.77 euros per car is what this ceiling is worth against the constant rule, on the holdout. Matching every advertised price would still leave 1,696.68 euros per car of loss on the table. That is the most a better prediction of these listings could save. A different dealer cost ratio, or a measured reconditioning cost, would change the number.
