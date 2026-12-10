@@ -29,3 +29,10 @@ This file is the history of the project. Append an entry when a choice changes t
 - Why. On the training rows, five-fold mean loss was 1,915.19 euros per car for age, kilometers, and horsepower (SE 46.20), 1,729.64 with weight added (SE 49.56), and 1,887.64 with diesel and CNG indicators (SE 44.02). The rule, set before looking at the test rows, keeps the proposal model unless another candidate's mean plus its standard error is still below the proposal mean. Weight cleared that bar. The held-out scores below were computed after this choice. Seed 600.
 - Alternative. The proposal's three predictors, and the same three plus fuel indicators.
 - Revisit. If dropping the cars at 1,400 kg and above removed the weight association. On the training rows it does not: the weight coefficient is 17.70 euros per kg with those rows, and 20.26 without the five of them.
+
+## 2026-12-10: a matched advertised price has loss zero
+
+- Decision. State the value of a perfect prediction as the 1,696.68 euros per car the current ceiling loses on the holdout. Matching the advertised price sets the loss to zero, so that amount is saved, not left behind.
+- Why. The note on commit 5b37cd9. The value slide had said a perfect match would still leave 1,696.68 euros per car.
+- Alternative. Treating 1,696.68 as loss that remains after the ceiling matches every advertised price.
+- Revisit. The holdout scores do not change. The sentence was the mistake. The same note says the normal curve with one spread is the assumption that fails, which the residual section already measures.
